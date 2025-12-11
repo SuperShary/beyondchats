@@ -1,0 +1,63 @@
+{
+    "status": "success",
+    "status_code": 200,
+    "message": "Message sent successfully!",
+    "data": {
+        "vector_data": [
+            {
+                "id": 28960,
+                "source_url": "https://www.drmalpani.com/hotels",
+                "text": "Hotels Near Malpani Infertility Clinic. Happy Home Hotel: 66, Woodehouse Road, Colaba, Mumbai. A/C Room, Attached Bathroom. Room Charges 1400/- Single Room, 2000/- Double Room. This is a 5 min walk away from the clinic. Tel: 91-22-22186072",
+                "tokens": 60,
+                "created_at": "2024-02-09T00:00:00.000Z"
+            },
+            {
+                "id": 27025,
+                "source_url": "https://www.drmalpani.com/hotels",
+                "text": "Gopal Mansion: This is a building with 50 rooms, about 30 min away from the clinic, which is run exclusively for patients and their relatives. An airconditioned room with TV and bath is only Rs 800 per night, and is run as a charitable service.",
+                "tokens": 55,
+                "created_at": "2024-02-09T00:00:00.000Z"
+            },
+            {
+                "id": 38508,
+                "source_url": "https://www.drmalpani.com/travel",
+                "text": "Coming to Malpani Infertility Clinic for IVF treatment. Mumbai offers a plethora of delights for the visitor. Gateway of India monument, Prince of Wales Museum, Hanging Gardens. Elephanta Island caves are a must-see.",
+                "tokens": 45,
+                "created_at": "2024-02-09T00:00:00.000Z"
+            }
+        ],
+        "sources": {
+            "message_id": 361938,
+            "vector_ids": [
+                28960,
+                27025,
+                38508
+            ],
+            "vectors_info": [
+                {
+                    "score": 0.52,
+                    "vector_id": 28960,
+                    "tokens_count": 60
+                },
+                {
+                    "score": 0.51,
+                    "vector_id": 27025,
+                    "tokens_count": 55
+                },
+                {
+                    "score": 0.43,
+                    "vector_id": 38508,
+                    "tokens_count": 45
+                }
+            ],
+            "vectors_used": [
+                27025,
+                28960
+            ],
+            "final_response": [
+                "For Gopal Mansion, an air-conditioned room with TV and bath is Rs 800 per night.",
+                "Happy Home Hotel offers single rooms for Rs 1400 and double rooms for Rs 2000."
+            ]
+        }
+    }
+}
