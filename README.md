@@ -12,6 +12,12 @@
 
 [Features](#-features) • [Quick Start](#-quick-start) • [Architecture](#-architecture) • [Scalability](#-scalability-at-scale) • [API](#-api-reference)
 
+---
+
+### ✨ Interactive Terminal UI - Just run `python main.py`!
+
+<img src="docs/interactive-ui.png" alt="Interactive Terminal UI" width="800"/>
+
 </div>
 
 ---
